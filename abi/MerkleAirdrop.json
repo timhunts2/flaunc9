@@ -208,7 +208,7 @@
         {
           "name": "",
           "type": "address",
-          "internalType": "address"
+          "internalType": "contract IFLETH"
         }
       ],
       "stateMutability": "view"
